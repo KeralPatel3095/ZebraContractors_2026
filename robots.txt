@@ -1,0 +1,5 @@
+# https://www.zebracontractors.com
+User-agent: *
+Allow: /
+
+Sitemap: https://www.zebracontractors.com/sitemap.xml

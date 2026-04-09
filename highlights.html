@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project highlights | Zebra Contractors — Toronto GTA</title>
+    <meta
+      name="description"
+      content="Selected projects and expertise from Zebra Contractors: residential and commercial construction highlights across the Greater Toronto Area."
+    />
+    <link rel="canonical" href="https://www.zebracontractors.com/highlights.html" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta property="og:locale" content="en_CA" />
+    <meta property="og:site_name" content="Zebra Contractors" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Project highlights | Zebra Contractors" />
+    <meta property="og:description" content="Selected construction and renovation highlights from the Zebra Contractors portfolio." />
+    <meta property="og:url" content="https://www.zebracontractors.com/highlights.html" />
+    <meta
+      property="og:image"
+      content="https://github.com/KeralPatel3095/images/blob/main/Zebra_Logo-removebg-preview.png?raw=true"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Project highlights | Zebra Contractors" />
+    <meta name="twitter:description" content="Portfolio highlights from Zebra Contractors in the GTA." />
+    <meta
+      name="twitter:image"
+      content="https://github.com/KeralPatel3095/images/blob/main/Zebra_Logo-removebg-preview.png?raw=true"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  </head>
+  <body>
+    <div class="promo-bar" role="region" aria-label="Promotional message">
+      <div class="container">
+        <p class="promo-bar__text">
+          Greater Toronto Area — <a href="contact.html">Book a consultation</a> for your next build.
+        </p>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="container">
+        <div class="logo">
+          <a href="index.html">
+            <img
+              src="https://github.com/KeralPatel3095/images/blob/main/Zebra_Logo-removebg-preview.png?raw=true"
+              alt="Zebra Contractors Logo"
+            />
+          </a>
+        </div>
+
+        <nav class="nav" aria-label="Primary">
+          <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="highlights.html" class="active">Highlights</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero page-hero--video" aria-labelledby="highlights-hero-heading">
+        <div class="page-hero-video-wrap" aria-hidden="true">
+          <video
+            id="highlights-hero-video"
+            class="page-hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+          >
+            <source src="images/Zebra contractors - 3 min.mov" type="video/mp4" />
+          </video>
+          <div class="page-hero-video-scrim"></div>
+        </div>
+        <div class="container">
+          <p class="page-hero-kicker" style="color: #d9bc73; text-transform: lowercase;">Project focus</p>
+          <h1 id="highlights-hero-heading" class="page-hero-title">Highlights</h1>
+          <p class="page-hero-lead">
+            A snapshot of where we apply our expertise—tap a card to learn more about each area.
+          </p>
+        </div>
+        <button
+          type="button"
+          class="unmute-toggle page-hero-unmute"
+          onclick="this.style.display='none'; document.getElementById('highlights-hero-video').muted = false;"
+        >
+          Tap to Unmute
+        </button>
+      </section>
+
+      <!-- Our Expertise Section -->
+      <section id="highlights" class="page-section highlights-page section-bleed section-bleed--warm">
+        <header class="section-head highlights-page-head">
+          <p class="highlights-page-kicker" style="color: #d9bc73; text-transform: lowercase;">Our expertise</p>
+          <h2 class="page-title page-title--xl highlights-page-title">Where we focus our craft</h2>
+          <p class="highlights-page-intro">From custom homes to garden suites, we build with intent.</p>
+        </header>
+        <div class="container highlights-container">
+          <ul class="highlights-list highlights-list--page">
+            <li>
+              <article class="highlights-row" onclick="openPopup('residential')">
+                <div class="highlights-row__media">
+                  <img src="images/04_Outside.jpg" alt="" />
+                </div>
+                <div class="highlights-row__body">
+                  <h3>Residential Builds</h3>
+                  <p>Custom homes fitted to your style.</p>
+                </div>
+                <span class="highlights-row__hint" aria-hidden="true">Tap</span>
+              </article>
+            </li>
+            <li>
+              <article class="highlights-row" onclick="openPopup('subdivision')">
+                <div class="highlights-row__media">
+                  <img src="images/mid-rise.jpg" alt="" />
+                </div>
+                <div class="highlights-row__body">
+                  <h3>Low-Rise to Mid-Rise Subdivisions</h3>
+                  <p>Modern, functional communities expertly crafted.</p>
+                </div>
+                <span class="highlights-row__hint" aria-hidden="true">Tap</span>
+              </article>
+            </li>
+            <li>
+              <article class="highlights-row" onclick="openPopup('commercial')">
+                <div class="highlights-row__media">
+                  <img src="images/commercial_building.jpg" alt="" />
+                </div>
+                <div class="highlights-row__body">
+                  <h3>Commercial Construction</h3>
+                  <p>Durable and modern infrastructure.</p>
+                </div>
+                <span class="highlights-row__hint" aria-hidden="true">Tap</span>
+              </article>
+            </li>
+            <li>
+              <article class="highlights-row" onclick="openPopup('renovation')">
+                <div class="highlights-row__media">
+                  <img src="images/Highlights_renovation.png" alt="" />
+                </div>
+                <div class="highlights-row__body">
+                  <h3>Renovations &amp; Remodels</h3>
+                  <p>Transform spaces with expert craftsmanship.</p>
+                </div>
+                <span class="highlights-row__hint" aria-hidden="true">Tap</span>
+              </article>
+            </li>
+            <li>
+              <article class="highlights-row" onclick="openPopup('garden')">
+                <div class="highlights-row__media">
+                  <img src="images/Garden_Sutie.jpg" alt="" />
+                </div>
+                <div class="highlights-row__body">
+                  <h3>New Garden Suite Unit</h3>
+                  <p>Unlock your property's potential.</p>
+                </div>
+                <span class="highlights-row__hint" aria-hidden="true">Tap</span>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Next Step Section -->
+      <section class="welcome-strip section-bleed section-bleed--paper highlights-page-next">
+        <div class="container welcome-strip-inner">
+          <p class="welcome-kicker" style="color: #d9bc73; text-transform: lowercase; margin-bottom: 10px;">Next step</p>
+          <h2>Ready to talk scope and timeline?</h2>
+          <p>Share your goals and we will help you plan the right team and sequence for your build.</p>
+          <div class="welcome-actions">
+            <a class="btn btn-primary" href="contact.html">Contact us</a>
+            <a class="btn" href="services.html">Our services</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="popup" class="popup" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+      <div class="popup-content">
+        <span class="close-btn" onclick="closePopup()" role="button" tabindex="0">&times;</span>
+        <h2 id="popup-title"></h2>
+        <p id="popup-description"></p>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>About Us</h3>
+            <p>
+              Zebra Contractors provides quality construction and renovation services with a focus on excellence and
+              customer satisfaction.
+            </p>
+          </div>
+
+          <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="about.html">About</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="highlights.html">Highlights</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h3>Contact Info</h3>
+            <ul class="contact-info">
+              <li><i class="fas fa-phone"></i> <a href="tel:+16477733956">(647) 773-3956</a></li>
+              <li><i class="fas fa-phone"></i> <a href="tel:+13657776062">(365) 777-6062</a></li>
+              <li><i class="fas fa-envelope"></i> <a href="mailto:info@zebracontractors.com">info@zebracontractors.com</a></li>
+              <li>
+                <i class="fas fa-map-marker-alt"></i>
+                <a href="https://maps.google.com/?q=Toronto,+Ontario,+Canada" target="_blank" rel="noopener noreferrer"
+                  >Toronto, Ontario, Canada</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h3>Follow Us</h3>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Zebra Contractors. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./assets/js/script.js"></script>
+  </body>
+</html>
