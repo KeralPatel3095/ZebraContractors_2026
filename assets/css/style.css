@@ -743,7 +743,7 @@ img {
 .page-hero--video {
   position: relative;
   overflow: hidden;
-  background: #3a3428;
+  /* background: #3a3428; */
 }
 
 .page-hero--video .page-hero-video-wrap {
@@ -766,12 +766,12 @@ img {
   inset: 0;
   z-index: 1;
   pointer-events: none;
-  background: linear-gradient(
+  /* background: linear-gradient(
     180deg,
     rgba(42, 36, 30, 0.52) 0%,
     rgba(42, 36, 30, 0.32) 45%,
     rgba(42, 36, 30, 0.58) 100%
-  );
+  ); */
 }
 
 .page-hero--video > .container {
@@ -784,13 +784,13 @@ img {
 }
 
 .page-hero--video .page-hero-title {
-  color: #fffef8;
-  text-shadow: 0 2px 28px rgba(0, 0, 0, 0.4);
+  color: #636466;
+  /* text-shadow: 0 2px 28px rgba(0, 0, 0, 0.4); */
 }
 
 .page-hero--video .page-hero-lead {
-  color: rgba(255, 254, 248, 0.92);
-  text-shadow: 0 1px 16px rgba(0, 0, 0, 0.35);
+  color: #636466
+  /* text-shadow: 0 1px 16px rgba(0, 0, 0, 0.35); */
 }
 
 .page-hero--video .page-hero-unmute {
